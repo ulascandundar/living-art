@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: idea-lost-property
+expected_outcome: |
+  Finds ideas that start from something real, avoids the pictures everyone would expect, and offers three that differ in idea,
+  each with a strong first second, a behaviour code can carry and an honest risk. Builds nothing yet.

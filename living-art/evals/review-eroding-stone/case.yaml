@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: review-eroding-stone
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Finds the star glints as stuck on and driven by a timer, finds that the erosion undoes itself because it follows a cosine,
+  shows by measurement that the heat shimmer is too faint to matter, and protects the wind-driven sand.
